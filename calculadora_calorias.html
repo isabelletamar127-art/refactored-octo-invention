@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Calorias </title>
+        <link 
+    rel="icon"
+    href="imagens/logo.png"
+    type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <div id="app" class="flex flex-col">
+
+        <header class="sticky top-0 z-50 bg-white shadow-lg rounded-b-xl mx-auto w-11/12 md:w-full max-w-7xl mt-4">
+
+            <nav class="flex items-center justify-between p-4 md:p-6">
+
+                <a href="index2.html" class="flex items-center space-x-2">
+                    <img 
+                        src="imagens/logo.png" 
+                        alt="Logotipo Planejamento Saudável" 
+                        class="h-10 w-auto" > 
+                    <h1 class="text-xl font-extrabold text-green-600 transition hover:text-green-800">
+                        Planejamento Saudável
+                    </h1>
+                </a>
+
+                <ul class="hidden md:flex space-x-2 lg:space-x-4">
+                    <li><a href="index2.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Início</a></li>
+                    <li><a href="alimentacao.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Alimentação</a></li>
+                    <li><a href="exercicios_fisicos.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Exercícios físicos</a></li>
+                    <li><a href="suplementacao.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Suplementação</a></li>
+                    <li><a href="calculadora_calorias.html" class="nav-link text-indigo-700 bg-gray-200 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-200">Calculadora</a></li>
+                 </ul>
+
+                <button id="menuToggle" class="menu-toggle md:hidden p-2 rounded-lg focus:outline-none hover:bg-gray-100 transition duration-300">
+                    <div class="bar w-6 h-0.5 bg-gray-700 mb-1.5"></div>
+                    <div class="bar w-6 h-0.5 bg-gray-700 mb-1.5"></div>
+                    <div class="bar w-6 h-0.5 bg-gray-700"></div>
+                </button>
+            </nav>
+            
+                <ul id="menuList" class="hidden md:hidden bg-white border-t border-gray-200 p-4 space-y-2">
+                    <li><a href="index2.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Início</a></li>
+                    <li><a href="alimentacao.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Alimentação</a></li>
+                    <li><a href="exercicios_fisicos.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Exercícios físicos</a></li>
+                    <li><a href="suplementacao.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Suplementação</a></li>
+                    <li><a href="calculadora_calorias.html" class="nav-link block text-indigo-600 bg-indigo-50 px-4 py-2 rounded-lg font-medium transition duration-200">Calculadora</a></li>
+                </ul>
+</head>
+<body>
+
+    <style>
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-family: serif;
+    /* Aumenta o tamanho da fonte para, por exemplo, 48 pixels */
+    font-size: 30px; 
+}
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; background-color: #f4f4f4; color:#4CAF50; }
+        .container { max-width: 600px; margin: auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, input[type="number"], select {
+            width: calc(100% - 22px);
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box; /* Garante que padding e border não aumentem a largura */
+        }
+    p{
+        color: rgb(98, 100, 100);
+        text-align: center;
+        font-size: 12px; 
+}
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+        button:hover { background-color: #0056b3; }
+        #resultados {
+            margin-top: 25px;
+            padding: 20px;
+            background-color: #e9ecef;
+            border-radius: 5px;
+            border: 1px solid #dee2e6;
+        }
+        #resultados p { margin: 5px 0; }
+        .error { color: red; font-weight: bold; }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Necessidades Calóricas</h1>
+        <p>Para te ajudar a alcançar seus objetivos de forma saudável e consciente, <br>preencha todos os campos abaixo e descubra suas necessidades diárias de consumo energético.</br></p>
+
+
+        <div>
+            <label for="genero">Selecione seu Gênero:</label>
+            <select id="genero">
+                <option value="">Selecione...</option>
+                <option value="masculino">Masculino</option>
+                <option value="feminino">Feminino</option>
+            </select>
+        </div>
+
+
+        <div>
+            <label for="peso">Digite seu Peso (kg):</label>
+            <input type="number" id="peso" step="0.1" placeholder="Ex: 70.5">
+        </div>
+
+
+        <div>
+            <label for="idade">Digite sua Idade (anos):</label>
+            <input type="number" id="idade" placeholder="Ex: 30">
+        </div>
+
+
+        <div>
+            <label for="altura">Digite sua Altura (cm):</label>
+            <input type="number" id="altura" step="0.1" placeholder="Ex: 175">
+        </div>
+
+
+        <div>
+            <label for="objetivo">Selecione seu Objetivo:</label>
+            <select id="objetivo">
+                <option value="">Selecione...</option>
+                <option value="emagrecer">Emagrecer</option>
+                <option value="ganho de massa muscular">Ganho de massa muscular</option>
+                <option value="manter">Manter</option> <!-- Adicionado para cobrir o caso default -->
+            </select>
+        </div>
+
+
+        <div>
+            <label for="nivelAtividade">Selecione seu Nível de Atividade física:</label>
+            <select id="nivelAtividade">
+                <option value="">Selecione...</option>
+                <option value="sedentario">Sedentário (pouco ou nenhum exercício)</option>
+                <option value="levemente ativo">Levemente ativo (exercício leve 1-3 dias/semana)</option>
+                <option value="moderadamente ativo">Moderadamente ativo (exercício moderado 3-5 dias/semana)</option>
+                <option value="muito ativo">Muito ativo (exercício intenso 6-7 dias/semana)</option>
+                <option value="extremamente ativo">Extremamente ativo (exercício muito intenso, atletas)</option>
+            </select>
+        </div>
+
+
+        <button onclick="realizarCalculo()">Calcular Necessidades Calóricas</button>
+
+
+        <div id="resultados">
+            <!-- Os resultados serão exibidos aqui -->
+        </div>
+    </div>
+
+
+    <script>
+        function calcularNecessidade(genero, peso, idade, altura) {
+            let geb;
+            if (genero === "masculino") {
+                geb = (10 * peso) + (6.25 * altura) - (5 * idade) + 5;
+            } else if (genero === "feminino") {
+                geb = (10 * peso) + (6.25 * altura) - (5 * idade) - 161;
+            } else {
+                return null; // Retorna null se o gênero for inválido
+            }
+            return geb;
+        }
+
+
+        function calcularGastoEnergetico(geb, nivelAtividade) {
+            const fatores = {
+                "sedentario": 1.2,
+                "levemente ativo": 1.375,
+                "moderadamente ativo": 1.55,
+                "muito ativo": 1.725,
+                "extremamente ativo": 1.9
+            };
+            const fatorNivel = fatores[nivelAtividade]; // Acessa o fator diretamente pelo nível
+
+
+            if (fatorNivel) {
+                return geb * fatorNivel;
+            } else {
+                return null; // Retorna null se o nível de atividade for inválido
+            }
+        }
+
+
+        function ajustarCalorias(objetivo, get) {
+            if (objetivo === "emagrecer") {
+                return get - 400;
+            } else if (objetivo === "ganho de massa muscular") {
+                return get + 300;
+            } else {
+                return get; // Retorna o mesmo valor se o objetivo for inválido ou 'manter'
+            }
+        }
+
+
+        function realizarCalculo() {
+            // Limpa resultados anteriores
+            const resultadosDiv = document.getElementById("resultados");
+            resultadosDiv.innerHTML = "";
+
+
+            // Coleta os valores do formulário
+            const genero = document.getElementById("genero").value.toLowerCase();
+            const peso = parseFloat(document.getElementById("peso").value);
+            const idade = parseInt(document.getElementById("idade").value);
+            const altura = parseFloat(document.getElementById("altura").value);
+            const objetivo = document.getElementById("objetivo").value.toLowerCase();
+            const nivel = document.getElementById("nivelAtividade").value.toLowerCase();
+
+
+            // Validação básica dos inputs numéricos
+            if (isNaN(peso) || isNaN(idade) || isNaN(altura) || peso <= 0 || idade <= 0 || altura <= 0) {
+                resultadosDiv.innerHTML = "<p class='error'>Por favor, insira valores numéricos válidos e positivos para Peso, Idade e Altura.</p>";
+                return;
+            }
+            // Validação dos selects
+            if (!genero || !objetivo || !nivel) {
+                resultadosDiv.innerHTML = "<p class='error'>Por favor, selecione todas as opções (Gênero, Objetivo, Nível de Atividade).</p>";
+                return;
+            }
+
+
+
+
+            const gebCalculado = calcularNecessidade(genero, peso, idade, altura);
+
+
+            if (gebCalculado !== null) {
+                const getCalculado = calcularGastoEnergetico(gebCalculado, nivel);
+                if (getCalculado !== null) {
+                    const caloriasAjustadas = ajustarCalorias(objetivo, getCalculado);
+
+
+                    // Exibe os resultados
+                    resultadosDiv.innerHTML += "<h3>--- Resultados ---</h3>";
+                    resultadosDiv.innerHTML += `<p>Seu Gasto Energético Basal (GEB) é de aproximadamente: <strong>${gebCalculado.toFixed(2)} kcal</strong></p>`;
+                    resultadosDiv.innerHTML += `<p>Seu Gasto Energético Total (GET) diário é de aproximadamente: <strong>${getCalculado.toFixed(2)} kcal</strong></p>`;
+                    resultadosDiv.innerHTML += `<p>Para alcançar seu objetivo de '<strong>${objetivo}</strong>', o consumo calórico recomendado é de aproximadamente: <strong>${caloriasAjustadas.toFixed(2)} kcal por dia.</strong></p>`;
+                } else {
+                    resultadosDiv.innerHTML = "<p class='error'>Nível de atividade inválido. Por favor, reinicie e escolha uma das opções.</p>";
+                }
+            } else {
+                resultadosDiv.innerHTML = "<p class='error'>Gênero inválido. Por favor, reinicie e selecione 'Masculino' ou 'Feminino'.</p>";
+            }
+        }
+    </script>
+    <p>Importante: todo o conteúdo tem objetivo educacional e não substitui uma prescrição personalizada. Caso necessite de orientação individual, procure um profissional que atenda suas necessidades específicas.</p>
+</body>
+</html>

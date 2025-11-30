@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento Saudável - Exercícios físicos</title>
+    <link 
+    rel="icon"
+    href="imagens/logo.png"
+    type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* Manter os estilos existentes para títulos */
+        h1, h2 {
+            text-align: center;
+            text-transform: uppercase;
+            font-family: serif;
+            font-size: 30px; 
+        }
+
+ table, th, td {
+ border: 1px solid black;
+ border-collapse: collapse;
+}
+caption {
+ text-align: center;
+ font-size: 1.8em;
+ background-color: rgb(134, 189, 79);
+ }
+ td{
+ text-align: center;
+ }
+table {
+ width: 70%;
+ margin-left: auto;
+ margin-right: auto;
+}
+.nao-centralizar {
+ text-align: left;
+}
+tr:nth-child(even) {
+ background-color: rgb(200, 245, 155);
+}
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <div id="app" class="flex flex-col">
+
+        <header class="sticky top-0 z-50 bg-white shadow-lg rounded-b-xl mx-auto w-11/12 md:w-full max-w-7xl mt-4">
+
+            <nav class="flex items-center justify-between p-4 md:p-6">
+
+                <a href="index.html" class="flex items-center space-x-2">
+                    <img 
+                        src="imagens/logo.png" 
+                        alt="Logotipo Planejamento Saudável" 
+                        class="h-10 w-auto" > 
+                    <h1 class="text-xl font-extrabold text-green-600 transition hover:text-green-800">
+                        Planejamento Saudável
+                    </h1>
+                </a>
+
+                <ul class="hidden md:flex space-x-2 lg:space-x-4">
+                    <li><a href="index.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Início</a></li> 
+                    
+                    <li><a href="alimentacao.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Alimentação</a></li>
+                    
+                    <li><a href="exercicios_fisicos.html" class="nav-link text-indigo-700 bg-gray-200 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-200">Exercícios físicos</a></li>
+                    
+                    <li><a href="suplementacao.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Suplementação</a></li>
+                    <li><a href="calculadora_calorias.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Calculadora</a></li>
+                </ul>
+
+                <button id="menuToggle" class="menu-toggle md:hidden p-2 rounded-lg focus:outline-none hover:bg-gray-100 transition duration-300">
+                    <div class="bar w-6 h-0.5 bg-gray-700 mb-1.5"></div>
+                    <div class="bar w-6 h-0.5 bg-gray-700 mb-1.5"></div>
+                    <div class="bar w-6 h-0.5 bg-gray-700"></div>
+                </button>
+            </nav>
+            
+            <ul id="menuList" class="hidden md:hidden bg-white border-t border-gray-200 p-4 space-y-2">
+                <li><a href="index.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Início</a></li>
+                
+                <li><a href="alimentacao.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Alimentação</a></li>
+                
+                <li><a href="exercicios_fisicos.html" class="nav-link block text-indigo-600 bg-indigo-50 px-4 py-2 rounded-lg font-medium transition duration-200">Exercícios físicos</a></li>
+                
+                <li><a href="suplementacao.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Suplementação</a></li>
+                <li><a href="calculadora_calorias.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Calculadora</a></li>
+            </ul>
+        </header>
+
+        <main class="flex-grow container mx-auto p-6 md:p-10 mt-8">
+            <h1 class="text-4xl font-extrabold text-brack-600 mb-6">Importância dos Exercícios Físicos</h1>
+            <br>
+            <p class="text-black-600">Os exercícios físicos desempenham um papel crucial tanto na perda de peso (emagrecimento) quanto no ganho de massa muscular, 
+                sendo fundamentais para alcançar e manter uma boa saúde física e mental. Vamos explorar a importância de ambos os aspectos:</p>
+            <br>
+            <br>
+            <div style="display: flex; justify-content: center; align-items: center;">
+                <img 
+                    src="https://s3.sa-east-1.amazonaws.com/static.activodeporte.com/brasil/uploads/2017/03/02153800/voltaaotreino.jpg" 
+                    alt="Imagem de uma mulher correndo"
+                    class="rounded-lg shadow-xl" >
+            </div>            
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>1. Importância dos Exercícios para o Emagrecimento</b></h3>
+                <br>
+                <p><b>O emagrecimento acontece quando o corpo queima mais calorias do que consome, o que cria um déficit calórico.
+                     Os exercícios físicos ajudam nesse processo de várias formas:</b></p>
+                <br>
+                <p><b>Aumento do gasto calórico: </b> Atividades como caminhada, corrida, natação ou musculação aumentam a quantidade de calorias queimadas,
+                     o que contribui diretamente para a perda de peso.</p>
+                <br>
+                <p><b>Aceleração do metabolismo:</b>Exercícios intensos e de resistência, como treino intervalado de alta intensidade (HIIT), podem acelerar o metabolismo,
+                     fazendo com que o corpo continue queimando calorias mesmo depois do exercício.</p>
+                <br>
+                <p><b>Preservação da massa muscular:</b>  Quando você perde peso de forma saudável, você não perde apenas gordura, mas também pode perder massa muscular.
+                     Fazer exercícios, especialmente musculação, ajuda a preservar e até aumentar a massa muscular, o que é essencial para manter o metabolismo elevado.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>2. Importância dos Exercícios para o Ganho de Massa Muscular</b></h3>
+                <br>
+                <p><b>O ganho de massa muscular ocorre quando os músculos são desafiados além do que estão acostumados, o que cria microlesões nas fibras musculares. 
+                    Após a recuperação, elas se tornam mais fortes e maiores. Aqui está como os exercícios ajudam nesse processo:
+                </b></p>
+                <br>
+                <p><b>Treinamento de resistência (musculação):</b>A musculação é o tipo de exercício mais eficaz para estimular o crescimento muscular. 
+                    Levantar pesos, usar máquinas de musculação ou fazer exercícios com o peso do corpo cria esse estresse que resulta no ganho de massa muscular.</p>
+                <br>
+                <p><b>Estímulo ao aumento de proteínas musculares:</b>Os músculos precisam de proteínas para se recuperar e crescer. 
+                    Com o aumento da ingestão de proteínas aliada ao treinamento de resistência, é possível maximizar o crescimento muscular.</p>
+                <br>
+                <p><b>Aumento da força:</b>  A prática regular de musculação não só aumenta o tamanho dos músculos, 
+                    mas também sua força, o que pode melhorar o desempenho em outras atividades físicas.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>3. Equilíbrio entre Emagrecimento e Ganho Muscular</b></h3>
+                <br>
+                <p><b>É possível emagrecer e ganhar massa muscular simultaneamente, mas exige um planejamento cuidadoso. Isso inclui:</b></p>
+                <br>
+                <p><b>Dieta balanceada:</b>Para emagrecer, você precisa estar em um déficit calórico, mas, para ganhar músculo, o corpo precisa de calorias e nutrientes suficientes, especialmente proteínas.
+                     Portanto, uma alimentação balanceada, rica em proteínas e com o controle das calorias, é essencial para alcançar os dois objetivos.</p>
+                <br>
+                <p><b>Exercícios combinados: </b> Uma combinação de exercícios aeróbicos (para queima de gordura) e musculação (para ganho de massa muscular) é altamente eficaz.
+                     O treino de resistência mantém e aumenta a massa muscular enquanto os exercícios aeróbicos ajudam a reduzir a gordura corporal.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>Conclusão</b></h3>
+                <br>
+                <p>Os exercícios físicos são fundamentais tanto para emagrecer quanto para ganhar massa muscular, e a chave está no equilíbrio entre os tipos de treino e na alimentação adequada.
+                     Enquanto os exercícios aeróbicos ajudam no emagrecimento, os de resistência são essenciais para o ganho de músculo. 
+                     Um plano bem estruturado pode permitir que ambos os objetivos sejam atingidos ao mesmo tempo, promovendo uma saúde física ótima e uma composição corporal mais equilibrada.</p>
+               <br>
+               <br>
+               <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>Tabela de Exercícios:</b></h3>       
+        </main>
+    </div>
+    <table style="width:50%">
+        <tr>
+        <caption ><b>Treino Semanal: Emagrecimento + Hipertrofia</b></caption>
+        </tr>
+        <tr>
+        <td><b>Tipo de Treino</b></td>
+        <td><b>Frequência</b></td>
+        <td><b>Exercícios</b></td>
+        <td><b>Séries/Repetições</b></td>
+        <td><b>Observações</b></td>
+        </tr>
+        <tr>
+        <td>Treino de Força (Musculação)</td>
+        <td>3 a 5x por semana</td>
+        <td class="nao-centralizar">
+        <ul style="list-style-type: none;">
+        <li>Agachamento</li>
+        <li>Levantamento terra</li>
+        <li>Supino</li>
+        <li>Barra fixa ou puxada alta</li>
+        <li>Remada</li>
+        <li>Desenvolvimento de ombro</li>
+        </ul>
+        </td>
+        <td>4 séries de 8 a 12 repetições</td>
+        <td>Use carga desafiadora. Foque em movimentos multiarticulares.</td>
+       </tr>
+        <tr>
+        <td>HIIT (Alta Intensidade Intervalada)</td>
+        <td>2 a 3x por semana</td>
+        <td class="nao-centralizar">
+        <ul style="list-style-type: none;">
+        <li>Burpees</li>
+        <li>Agachamento com salto</li>
+        <li>Mountain climbers</li>
+        <li>Polichinelo ou corrida no lugar</li>
+        </ul>
+        </td>
+        <td>4 rodadas: 30s exercício / 10s descanso</td>
+        <td>Duração de 15 a 20 min. Alta queima calórica. Preserva massa muscular.</td>
+        </tr>
+        <tr>
+        <td>Cardio (Opcional)</td>
+        <td>2 a 3x por semana</td>
+        <td class="nao-centralizar">
+        <ul style="list-style-type: none;">
+        <li> Corrida (intervalada)</li>
+        <li> Ciclismo ou spinning</li>
+        <li>Natação</li>
+        </ul>
+        </td>
+        <td>30 a 45 minutos</td>
+        <td>Auxilia na queima de gordura extra. Pode alternar com o
+       HIIT.</td>
+        </tr>
+        <br>
+        <br>
+        </table>
+        <div>
+            <main class="flex-grow container mx-auto p-6 md:p-10 mt-8">
+            <br>
+            <h3 class="text-2xl font-extrabold text-black-600 mb-4"><b>Dicas Nutricionais e de Estilo de Vida</b></h3>  
+            <p class="mb-3"><b>Alimentação:</b> Foque em proteínas magras (frango, ovos, peixe), carboidratos complexos (batata-doce, arroz integral) e gorduras boas (abacate, azeite).</p>
+            <p class="mb-3"><b>Sono:</b> Durma bem (7-9h por noite). O crescimento muscular acontece no descanso.</p>
+            <p class="mb-3"><b>Hidratação</b> Beba bastante água. Essencial para desempenho e recuperação muscular.</p>
+            <br>
+            <p style="color:MediumSeaGreen;"><b>Aqui termina a guia sobre Exercícios físicos, siga em frente para próxima guia.</b></p>
+        </main>
+        </div>
+
+       
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento Saudável - Suplementação</title>
+    <link 
+    rel="icon"
+    href="imagens/logo.png"
+    type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+
+        h1, h2 {
+            text-align: center;
+            text-transform: uppercase;
+            font-family: serif;
+            /* Aumenta o tamanho da fonte para, por exemplo, 48 pixels */
+            font-size: 30px; 
+        }
+
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <div id="app" class="flex flex-col">
+
+        <header class="sticky top-0 z-50 bg-white shadow-lg rounded-b-xl mx-auto w-11/12 md:w-full max-w-7xl mt-4">
+
+            <nav class="flex items-center justify-between p-4 md:p-6">
+
+                <a href="index.html" class="flex items-center space-x-2">
+                    <img 
+                        src="imagens/logo.png" 
+                        alt="Logotipo Planejamento Saudável" 
+                        class="h-10 w-auto" > 
+                    <h1 class="text-xl font-extrabold text-green-600 transition hover:text-green-800">
+                        Planejamento Saudável
+                    </h1>
+                </a>
+
+                <ul class="hidden md:flex space-x-2 lg:space-x-4">
+                    <li><a href="index.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Início</a></li> 
+                    
+                    <li><a href="alimentacao.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Alimentação</a></li>
+                    
+                    <li><a href="exercicios_fisicos.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Exercícios físicos</a></li>
+                    
+                    <li><a href="suplementacao.html" class="nav-link text-indigo-700 bg-gray-200 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-200">Suplementação</a></li>
+                    
+                    <li><a href="calculadora_calorias.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Calculadora</a></li>
+                </ul>
+
+                <button id="menuToggle" class="menu-toggle md:hidden p-2 rounded-lg focus:outline-none hover:bg-gray-100 transition duration-300">
+                    <div class="bar w-6 h-0.5 bg-gray-700 mb-1.5"></div>
+                    <div class="bar w-6 h-0.5 bg-gray-700 mb-1.5"></div>
+                    <div class="bar w-6 h-0.5 bg-gray-700"></div>
+                </button>
+            </nav>
+            
+            <ul id="menuList" class="hidden md:hidden bg-white border-t border-gray-200 p-4 space-y-2">
+                <li><a href="index.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Início</a></li>
+                
+                <li><a href="alimentacao.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Alimentação</a></li>
+                
+                <li><a href="exercicios_fisicos.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Exercícios físicos</a></li>
+                
+                <li><a href="suplementacao.html" class="nav-link block text-indigo-600 bg-indigo-50 px-4 py-2 rounded-lg font-medium transition duration-200">Suplementação</a></li>
+                
+                <li><a href="calculadora_calorias.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Calculadora</a></li>
+            </ul>
+        </header>
+
+        <main class="flex-grow container mx-auto p-6 md:p-10 mt-8">
+            <h1 class="text-4xl font-extrabold text-black-600 mb-6">Importância da suplementação</h1>
+            <p class="text-gray-600">O uso de suplementos pode ser um complemento útil para ajudar a atingir objetivos de emagrecimento ou ganho de massa muscular,
+                 principalmente quando aliados a uma alimentação balanceada e a um treino adequado.</p>
+            <br>
+            <br>
+            <div style="display: flex; justify-content: center; align-items: center;">
+                <img 
+                    src="https://organicbargains.co.uk/cdn/shop/files/Banner_1200x1200-ezgif.com-crop_1.png?v=1713196515&width=1080" 
+                    alt="A imagem exibe uma variedade colorida de frutas frescas, vegetais e suplementos alimentares dispostos sobre uma superfície de madeira branca rústica."
+                    class="rounded-lg shadow-xl" >
+                    <br>
+                    <br>
+            </div>  
+            <br>
+            <br>
+            <p class="text-black-600"> Embora os suplementos não sejam essenciais para todos, eles podem ser eficazes para otimizar o desempenho, melhorar a recuperação e facilitar a ingestão de nutrientes em quantidades adequadas.
+                Vamos detalhar como diferentes suplementos ajudam em cada objetivo e como escolher os mais adequados.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b> Importância dos Suplementos</b></h3>
+                <br>
+                <p><b>1. Apoio na nutrição: </b> Suplementos ajudam a preencher lacunas na alimentação, garantindo que você ingira
+                     a quantidade certa de nutrientes, especialmente quando a dieta sozinha não é suficiente.</p>
+                <br>
+                <p><b>2. Melhora do desempenho físico:</b>Alguns suplementos podem melhorar a resistência, força e recuperação durante os treinos, permitindo um desempenho mais eficiente.</p>
+                <br>
+                <p><b>3. Recuperação mais rápida:</b> Os suplementos, como proteínas e BCAAs, ajudam a acelerar
+                     a recuperação muscular após o treino, reduzindo o risco de lesões e o cansaço.</p>
+                <br>
+                <p><b>4. Praticidade:</b>  São convenientes, especialmente quando você tem uma rotina intensa 
+                    e não consegue consumir alimentos ricos em nutrientes o tempo todo.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>Principais Suplementos Usados para Emagrecimento e Ganho de Massa Muscular</b></h3>
+                <br>
+                <p><b>Aqui estão alguns dos suplementos mais populares, explicando como eles ajudam em cada objetivo:</b></p>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>1. Whey Protein (Proteína do Soro do Leite)</b></h3>
+                <br>
+                <p><b> Função: </b> O whey protein é uma proteína de rápida absorção que fornece aminoácidos essenciais necessários para o crescimento e reparação muscular.  </p>
+                <br>
+                <p><b>Para Ganho de Massa Muscular: </b> Ajuda no processo de hipertrofia muscular, fornecendo as proteínas necessárias para reparar e construir músculos após o treino.</p>
+                <br>
+                <p><b>Para Emagrecimento:</b> Embora o foco do whey seja no ganho muscular, ele também pode ajudar no emagrecimento,
+                     pois a proteína aumenta a saciedade e ajuda a preservar a massa muscular enquanto o corpo queima gordura.</p>
+                <br>
+                <p><b>Como escolher:</b> Escolha um whey protein de alta qualidade, com baixo teor de carboidratos e gorduras, para otimizar a ingestão de proteínas sem adicionar calorias extras.
+                </p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b> 2. Creatina</b></h3>
+                <br>
+                <p><b> Função: </b>  A creatina é um suplemento que aumenta a produção de ATP (energia imediata), 
+                    permitindo treinos mais intensos e prolongados. Ela também ajuda no aumento da força muscular. </p>
+                <br>
+                <p><b>Para Ganho de Massa Muscular: </b>  A creatina favorece o aumento de força e desempenho durante exercícios de alta intensidade, o que resulta em melhores treinos e, consequentemente, em maior ganho muscular.</p>
+                <br>
+                <p><b>Para Emagrecimento:</b>Embora a creatina não seja diretamente associada ao emagrecimento, ela pode ajudar a melhorar o desempenho nos treinos,
+                     o que, a longo prazo, pode contribuir para a perda de gordura devido à maior intensidade nos exercícios.</p>
+                <br>
+                <p><b>Como escolher:</b> A creatina monohidratada é a forma mais estudada e eficaz. 
+                    Deve ser consumida antes ou após o treino para maximizar os efeitos.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b> 3. BCAA (Aminoácidos de Cadeia Ramificada)</b></h3>
+                <br>
+                <p><b> Função: </b>   O BCAA é composto por três aminoácidos essenciais (leucina, isoleucina e valina),
+                     que desempenham um papel importante na recuperação muscular e na redução da fadiga. </p>
+                <br>
+                <p><b>Para Ganho de Massa Muscular: </b>Ajuda a reduzir o catabolismo muscular (quebra de músculos),
+                     favorecendo a recuperação e o crescimento muscular após os treinos</p>
+                <br>
+                <p><b>Para Emagrecimento:</b>Pode ajudar a preservar a massa muscular
+                     enquanto você está em um déficit calórico, prevenindo a perda de músculo enquanto perde gordura.</p>
+                <br>
+                <p><b>Como escolher:</b>Escolha BCAAs com uma proporção de leucina maior,
+                     pois a leucina é a principal responsável pela ativação da síntese proteica muscular.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b> 4. L-Carnitina</b></h3>
+                <br>
+                <p><b> Função: </b>A L-carnitina ajuda a transportar ácidos graxos para dentro das células, 
+                    onde são queimados para produzir energia. Isso pode ajudar a melhorar o desempenho físico e acelerar a queima de gordura.
+                </p>
+                <br>
+                <p><b>Para Ganho de Massa Muscular: </b>Não tem um impacto direto no ganho muscular,
+                     mas pode ser útil para melhorar a eficiência do metabolismo de gordura e promover uma recuperação mais rápida.</p>
+                <br>
+                <p><b>Para Emagrecimento:</b> Auxilia no processo de queima de gordura, ajudando a aumentar a utilização das gorduras como fonte de energia durante o exercício.
+                </p>
+                <br>
+                <p><b>Como escolher:</b>A versão líquida ou em cápsulas pode ser uma boa opção, geralmente tomada antes do treino para otimizar o desempenho.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b> 5. Termogênicos</b></h3>
+                <br>
+                <p><b> Função: </b>Os termogênicos são suplementos que aumentam a taxa de metabolismo e a termogênese, ajudando o corpo a queimar mais calorias,
+                     geralmente através de uma combinação de cafeína e outros compostos naturais.</p>
+                <br>
+                <p><b>Para Ganho de Massa Muscular: </b>Não são essenciais para o ganho muscular,
+                     mas podem ser usados para melhorar a intensidade dos treinos e aumentar o gasto calórico.</p>
+                <br>
+                <p><b>Para Emagrecimento:</b> Ajudam na aceleração do metabolismo e na queima de gordura, 
+                    sendo úteis em uma estratégia de emagrecimento para aumentar o gasto calórico.</p>
+                <br>
+                <p><b>Como escolher:</b> Escolha produtos com ingredientes naturais e, se possível, consulte um nutricionista para evitar efeitos colaterais, como insônia ou aumento da pressão arterial.</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b> 6. Glutamina</b></h3>
+                <br>
+                <p><b> Função: </b> A glutamina é um aminoácido que desempenha um papel crucial na recuperação muscular e na função do sistema imunológico.</p>
+                <br>
+                <p><b>Para Ganho de Massa Muscular: </b>Pode ajudar na recuperação após treinos intensos e na redução do catabolismo muscular.</p>
+                <br>
+                <p><b>Para Emagrecimento:</b>Embora a glutamina não tenha um impacto direto no emagrecimento, ela ajuda a manter a saúde muscular enquanto você está em um déficit calórico, prevenindo a perda de massa magra.</p>
+                <br>
+                <p><b>Como escolher:</b> Pode ser consumida em pó ou cápsulas, geralmente após o treino para ajudar na recuperação muscular.
+                </p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b> Como Escolher Suplementos de Acordo com o Objetivo</b></h3>
+                <br>
+                <p><b>Para Emagrecimento:</b></p>
+                <br>
+                <p><b>Priorize:</b>Suplementos que ajudam a controlar o apetite (como proteínas e fibras), aceleram o metabolismo
+                     (termogênicos e L-carnitina) e preservam a massa muscular (BCAA e glutamina).
+                </p>
+                <br>
+                <p><b>Evite:</b>Suplementos com muitas calorias ou açúcares adicionados que podem sabotar seus esforços de emagrecimento.</p>
+                <br>
+                <p><b>Exemplo de suplemento ideal:</b> Whey Protein (para preservar músculos), L-Carnitina (para queima de gordura) e Termogênicos (para aumento do gasto calórico).</p>
+                <br>
+                <br>
+                <p><b>Para Ganho Muscular:</b></p>
+                <br>
+                <p><b>Priorize:</b>Suplementos que fornecem proteínas e aminoácidos essenciais para 
+                    o crescimento muscular (whey protein, BCAA, creatina), além de carboidratos para reposição de glicogênio.</p>
+                <br>
+                <p><b>Evite:</b> Suplementos que não contribuem diretamente para a recuperação ou crescimento muscular.</p>
+                <br>
+                <p><b>Exemplo de suplemento ideal:</b> Whey Protein (para fornecer proteína de alta qualidade), Creatina (para aumento de força) e BCAA (para recuperação e prevenção de catabolismo).</p>
+                <br>
+                <br>
+                <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>Conclusão</b></h3>
+                <p>Suplementos podem ser muito úteis para atingir objetivos específicos, seja para emagrecimento ou ganho muscular, desde que sejam usados com orientação adequada. Para o emagrecimento,
+                     prefira suplementos que ajudem a acelerar o metabolismo, controlar o apetite e preservar a massa muscular. Já para o ganho de massa muscular, priorize proteínas, aminoácidos e creatina
+                      para melhorar a recuperação e o desempenho nos treinos. Lembre-se de que os suplementos são um complemento, e uma dieta bem equilibrada, juntamente com um treino adequado, é 
+                      a chave para alcançar seus objetivos.</p>
+                      <br>
+                      <br>
+                      <p style="color:MediumSeaGreen;"><b>Aqui termina a guia sobre Exercícios físicos, siga em frente para próxima guia.</b></p>
+            </main>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

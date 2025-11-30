@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-br"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento Saudável - Alimentação</title>
+    <link 
+    rel="icon"
+    href="imagens/logo.png"
+    type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+        <style>
+
+h1, h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-family: serif;
+    /* Aumenta o tamanho da fonte para, por exemplo, 48 pixels */
+    font-size: 30px; 
+}
+table, th, td {
+border: 1px solid black;
+border-collapse: collapse;
+}
+caption {
+text-align: center;
+font-size: 1.8em;
+background-color: rgb(123, 188, 98);
+}
+td{
+text-align: center;
+}
+table {
+width: 70%;
+margin-left: auto;
+margin-right: auto;
+
+
+}
+.nao-centralizar {
+text-align: left;
+}
+tr:nth-child(even) {
+background-color:  rgb(118, 193, 118)
+}
+
+
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <div id="app" class="flex flex-col">
+
+        <header class="sticky top-0 z-50 bg-white shadow-lg rounded-b-xl mx-auto w-11/12 md:w-full max-w-7xl mt-4">
+
+            <nav class="flex items-center justify-between p-4 md:p-6">
+
+                <a href="index2.html" class="flex items-center space-x-2">
+                    <img 
+                        src="imagens/logo.png" 
+                        alt="Logotipo Planejamento Saudável" 
+                        class="h-10 w-auto" > 
+                    <h1 class="text-xl font-extrabold text-green-600 transition hover:text-green-800">
+                        Planejamento Saudável
+                    </h1>
+                </a>
+
+                <ul class="hidden md:flex space-x-2 lg:space-x-4">
+                    <li><a href="index2.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Início</a></li>                    
+                    <li><a href="alimentacao.html" class="nav-link text-indigo-700 bg-gray-200 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-200">Alimentação</a></li>
+                    <li><a href="exercicios_fisicos.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Exercícios físicos</a></li>
+                    <li><a href="suplementacao.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Suplementação</a></li>
+                    <li><a href="calculadora_calorias.html" class="nav-link text-green-600 hover:text-indigo-700 px-3 py-2 rounded-full font-medium transition duration-300 hover:bg-gray-100">Calculadora</a></li>
+                </ul>
+
+                <button id="menuToggle" class="menu-toggle md:hidden p-2 rounded-lg focus:outline-none hover:bg-gray-100 transition duration-300">
+                    <div class="bar w-6 h-0.5 bg-gray-700 mb-1.5"></div>
+                    <div class="bar w-6 h-0.5 bg-gray-700 mb-1.5"></div>
+                    <div class="bar w-6 h-0.5 bg-gray-700"></div>
+                </button>
+            </nav>
+            
+            <ul id="menuList" class="hidden md:hidden bg-white border-t border-gray-200 p-4 space-y-2">
+                <li><a href="index2.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Início</a></li>
+                
+                <li><a href="alimentacao.html" class="nav-link block text-indigo-600 bg-indigo-50 px-4 py-2 rounded-lg font-medium transition duration-200">Alimentação</a></li>
+                
+                <li><a href="exercicios_fisicos.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Exercícios físicos</a></li>
+                <li><a href="suplementacao.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Suplementação</a></li>
+                <li><a href="calculadora_calorias.html" class="nav-link block text-green-600 hover:bg-indigo-50 hover:text-indigo-600 px-4 py-2 rounded-lg font-medium transition duration-200">Calculadora</a></li>
+            </ul>
+        </header>
+
+        <main class="flex-grow container mx-auto p-6 md:p-10 mt-8">
+            <h1 class="text-4xl font-extrabold text-brack-600 mb-6">Importância da Alimentação</h1>
+<br>
+<p class="text-black-600">Para alcançar tanto o emagrecimento quanto o ganho de massa muscular, é fundamental entender os tipos de alimentos que são necessários
+    e como equilibrá-los na alimentação diária.</p>
+<br>
+            <div class="flex justify-center">
+    <img 
+        src="https://conteudo.imguol.com.br/c/entretenimento/c0/2021/01/26/alimentacao-dieta-1611694969402_v2_900x506.jpg" 
+        alt="Imagem de alimentos saudáveis"
+        class="rounded-lg shadow-xl" 
+    >
+</div>
+<br>
+<br>
+            <p class="text-black-600">Vamos abordar isso de forma clara, com tabelas e dicas gerais sobre os tipos de nutrientes mais importantes, suas funções e como
+ distribuí-los para atingir seus objetivos.</p>
+<br>
+<br>
+<table style="width:50%">
+<tr>
+<!--Aqui se inicia a tabela-->
+<caption ><b>Tabela de Macronutrientes</b></caption>
+</tr>
+<tr>
+<td><b>Macronutrientes</b></td>
+
+
+<td><b>Função no corpo</b></td>
+<td><b>Fontes alimentares</b></td>
+<td><b>Quantidade recomendada para emagrecimento</b></td>
+<td><b>Quantidade recomendada para ganho muscular</b></td>
+</tr>
+<tr>
+<td>Proteínas</td>
+<td>Crescimento e reparo muscular, saciedade, metabolismo</td>
+<td>Carne magra, frango, peixe, ovos, leguminosas, tofu, iogurte grego, whey protein.</td>
+
+
+<td>1,2 a 1,6g por kg de peso corporal</td>
+<td>1,6 a 2,2g por kg de peso corporal</td>
+</tr>
+<tr>
+<td>Carboidratos</td>
+<td>Fonte de energia, especialmente para exercícios intensos</td>
+<td>Arroz integral, batata doce, quinoa, aveia, frutas, legumes</td>
+<td>3 a 5g por kg de peso corporal</td>
+<td>4 a 6g por kg de peso corporal</td>
+</tr>
+<tr>
+<td>Gorduras boas</td>
+<td>Função hormonal, absorção de vitaminas, energia a longo prazo</td>
+<td>Abacate, azeite de oliva, castanhas, sementes, óleo de coco, peixes gordos</td>
+<td></td>
+<td></td>
+</tr>
+<br>
+<br>
+    </table>
+<br>
+
+<br>
+<div class="conteudo-abaixo">
+    <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>Macronutrientes Explicados:</b></h3>
+<br>
+    <p><b>Proteínas:</b> São essenciais para o crescimento e reparo muscular. No caso do emagrecimento, as proteínas ajudam a preservar a massa magra, enquanto em um processo de ganho muscular, elas são cruciais para a hipertrofia muscular.
+    Uma ingestão adequada de proteínas ajuda a controlar a fome e melhora o metabolismo.</p>
+    <br>
+    <p><b>Carboidratos:</b> São a principal fonte de energia do corpo, especialmente durante o exercício. Para o emagrecimento, é importante escolher carboidratos de baixo índice glicêmico, como grãos integrais, legumes e vegetais, que ajudam a manter os níveis de açúcar no sangue estáveis. 
+    Para quem busca ganho muscular, os carboidratos fornecem a energia necessária para treinos intensos, promovendo o aumento de massa muscular.</p>
+    <br>
+    <p><b>Gorduras boas:</b> Embora muitas vezes sejam evitadas, as gorduras saudáveis são essenciais para o equilíbrio hormonal e a absorção de nutrientes.
+    Elas são importantes tanto para emagrecer, pois contribuem para a saciedade, quanto para o ganho muscular, ajudando na produção de hormônios anabólicos, como a testosterona.</p>
+<br>
+<br>
+<h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>Dicas gerais para emagrecimento e ganho de massa muscular:</b></h3>
+<br>
+<br>
+<h4><b>1. Estratégia de Alimentação para Emagrecimento:</b></h4>
+<br>
+<p><b>Deficit calórico moderado:</b> Consuma menos calorias do que gasta, mas sem reduzir drasticamente a ingestão. 
+Isso ajuda a perder gordura de forma gradual, sem comprometer a massa muscular.</p>
+<br>
+<p><b>Priorize as proteínas:</b> Como as proteínas são mais saciantes, elas ajudam a controlar a fome, além de preservar a massa magra durante o emagrecimento.</p>
+<br>
+<p><b>Escolha carboidratos complexos:</b> Prefira fontes de carboidratos de baixo índice glicêmico, como aveia, batata doce, e legumes. 
+Eles liberam energia de forma gradual e ajudam a evitar picos de insulina.</p>
+<br>
+<p><b>Foque em gorduras saudáveis:</b> Use azeite de oliva, abacate, castanhas e sementes 
+para garantir que está consumindo gorduras boas, que ajudam a controlar a fome e são essenciais para a saúde hormonal.</p>
+<br>
+<br>
+<h4><b>2. Estratégia de Alimentação para Ganho Muscular:</b></h4>
+<br>
+<p><b>Superávit calórico controlado:</b>Para ganhar músculo, é necessário ingerir mais calorias do que o corpo queima, mas sem exageros.
+O aumento de calorias deve ser equilibrado com o aumento do treinamento.</p>
+<br>
+<p><b>Mais proteínas para construção muscular:</b>A ingestão de proteínas deve ser suficiente para promover a hipertrofia muscular.
+Além disso, distribuí-las ao longo do dia, em várias refeições, pode otimizar o crescimento muscular.
+</p>
+<br>
+<p><b>Carboidratos para energia:</b>  Durante o treino, o corpo precisa de energia extra para maximizar o desempenho.
+Consumir carboidratos antes e depois do treino ajuda a repor os estoques de glicogênio muscular e a acelerar a recuperação.</p>
+<br>
+<p><b> Gorduras para saúde hormonal:</b> As gorduras saudáveis também são fundamentais no ganho de massa muscular,
+já que ajudam na produção de hormônios que favorecem o crescimento muscular, como a testosterona.</p>
+<br>
+<br>
+    <h3 class="text-2xl font-extrabold text-black-600 mb-6"><b>Exemplo de Plano Alimentar para os Dois Objetivos:</b></h3>
+</div>
+
+ <table style="width:50%">
+ <tr>
+ <caption ><b>Plano Alimentar Focado no Emagrecimento</b></caption>
+ </tr>
+ <tr>
+ <td><b>Refeição</b></td>
+ <td><b>Alimento</b></td>
+ <td><b>Macronutrientes</b></td>
+ </tr>
+ <tr>
+ <td><b>Café da manhã</b></td>
+ <td>Omelete com claras de ovos e espinafre</td>
+ <td>Proteínas e gorduras boas</td>
+ </tr>
+ <tr>
+<td><b>Lanche da manhã </b></td>
+ <td>Iogurte grego sem açúcar com morangos</td>
+<td>Proteínas e carboidratos</td>
+ </tr>
+ <tr>
+<td><b>Almoço</b></td>
+ <td>Frango grelhado com quinoa e brócolis</td>
+ <td>Proteínas, carboidratos e fibras</td>
+ </tr>
+ <tr>
+<td><b>Lanche da tarde</b></td>
+<td>Amêndoas e uma maçã</td>
+<td>Gorduras boas e carboidratos</td>
+</tr>
+<tr>
+<td><b>Jantar</b></td>
+<td>Salmão grelhado com abóbora e aspargos</td>
+<td>Proteínas e gorduras boas</td>
+</tr>
+<tr>
+<td><b>Ceia</b></td>
+<td>Queijo cottage com linhaça</td>
+<td>Proteínas e gorduras boas</td>
+</tr>
+ <br>
+ <br>
+ </table>
+<br>
+<br>
+<table style="width: 80%">
+<tr>
+<caption ><b>Plano Alimentar Focado no Ganho Muscular </b></caption>
+</tr>
+<tr>
+<td><b>Refeição</b></td>
+<td><b>Alimento</b></td>
+<td><b>Macronutrientes</b></td>
+</tr>
+<tr>
+<td>Café da manhã</td>
+<td>Aveia com whey protein e banana</td>
+<td>Carboidratos e proteínas</td>
+</ul>
+</td>
+</tr>
+<tr>
+<td>Lanche da manhã</td>
+<td>Pão integral com abacate e peito de frango</td>
+<td>Proteínas, gorduras e carboidratos</td>
+</ul>
+</td>
+</tr>
+<td>Almoço</td>
+<td>Arroz integral com carne magra e salada de folhas</td>
+<td>Carboidratos, proteínas e gorduras</td>
+</ul>
+</td>
+</tr>
+<td>Lanche da tarde</td>
+<td>Batata doce com atum e azeite de oliva</td>
+<td>Carboidratos e proteínas</td>
+</ul>
+</td>
+</tr>
+<td>Jantar</td>
+<td>Peixe (salmão ou tilápia) com vegetais grelhados</td>
+<td>Proteínas e gorduras boas</td>
+</ul>
+</td>
+</tr>
+<td>Ceia</td>
+<td>Iogurte grego com chia e nozes</td>
+<td>Proteínas e gorduras boas</td>
+</tr>
+<br>
+<br>
+</table>
+<div>
+<br>
+<br>
+ <h3><b>Distribuição de Macronutrientes:</b></h3>  
+ <p>Aqui está um exemplo de como distribuir os macronutrientes ao longo do dia:</p>
+ <br>
+  <h4><b>1. Para emagrecimento:</b></h4>  
+ <p><b>Proteínas:</b> 30% do total de calorias</p> 
+ <p><b>Carboidratos:</b> 40% do total de calorias</p>
+ <p><b>Gorduras:</b> 30% do total de calorias</p>
+ <br>
+   <h4><b>2. Para ganho muscular:</b></h4>  
+ <p><b>Proteínas:</b> 25% do total de calorias</p> 
+ <p><b>Carboidratos:</b> 50% do total de calorias</p>
+ <p><b>Gorduras:</b> 25% do total de calorias</p>
+ <br>
+ <br>
+ <p style="color:MediumSeaGreen;"><b>Aqui termina a guia sobre Alimentação, siga em frente para próxima guia.</b></p>
+</div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
